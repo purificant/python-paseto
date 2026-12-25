@@ -28,6 +28,8 @@ lock:
 	poetry lock
 	# export requirements to simplify external build processes
 	poetry export --with dev --output requirements-dev.txt
+	# hash-pinned build tools for the release workflow
+	poetry export --only release --output requirements-release.txt
 
 # run tests
 test:
